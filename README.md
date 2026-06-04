@@ -1,6 +1,6 @@
-**DO NOT DELETE ANYTHING.**
+\-Github-
 
-
+Download the .rar file in release and extract it.
 
 \-Application-
 
